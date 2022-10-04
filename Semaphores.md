@@ -45,7 +45,7 @@ This method is used to return it's keys to the semaphore.
 By default, k=1.  
 
 ### ->try_get()
-This method is also used to get specified number of keys from the semaphore. But unlike get() method, here if keys are unavailable it will not wait and returns 0 and the next step executes.
+This method is also used to get specified number of keys from the semaphore. But unlike get() method, if keys are unavailable it will not wait and returns 0 and the next step executes.
 
 `semaphore_name.try_get(l);`  
 
