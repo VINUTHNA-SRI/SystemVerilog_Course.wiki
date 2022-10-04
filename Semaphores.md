@@ -57,12 +57,12 @@ Semaphores are basically used when multiple threads or processes are trying to a
 
 ## Examples
 
-**.** Below is the example of how to create a handle of semaphore and keys in it and how to get and put keys into the semaphore using the above mentioned methods.  
+**->** Below is the example of how to create a handle of semaphore and keys in it and how to get and put keys into the semaphore using the above mentioned methods.  
 
 **GitHub lab code link:** https://github.com/Nitish1371/IPC/blob/main/semaphore/semaphore_example1/sema_exam1.sv  
 **GitHub lab output link:** https://github.com/Nitish1371/IPC/blob/main/semaphore/semaphore_example1/transcript  
 
-**.** The second example helps in understanding how to use try_get() method.  
+**->** The second example helps in understanding how to use try_get() method.  
 
 **GitHub lab code link:** https://github.com/Nitish1371/IPC/blob/main/semaphore/semaphore_example2/sema_exam2.sv  
 **GitHub lab output link:** https://github.com/Nitish1371/IPC/blob/main/semaphore/semaphore_example2/transcript  
