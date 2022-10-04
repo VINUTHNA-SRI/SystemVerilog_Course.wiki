@@ -3,7 +3,7 @@ Semaphore is a built-in class which is provided in the built-in std package of S
 In an analogy, semaphore can be understood as a bike rentals shop from where we can use bikes(keys) and the other person(thread/process) can only use the bikes if they are available. And they(thread/process) should wait till the previous bikes are returned.
 
 
-Now we'll discuss how to use semaphores in system Verilog.
+Now we'll see how to use semaphores in system Verilog.
   
 **Syntax:**  
 
@@ -16,7 +16,7 @@ There are 4 main methods that we use from semaphore class.
 **.** put()  
 **.** try_get()  
 
-### new() 
+### ->new() 
 This method is used to create a semaphore with particular number of keys.  
 
 `semaphore_name=new(n);`  
@@ -28,7 +28,7 @@ If a semaphore is not created properly it returns null.
 > **Note:** Key count is the value that is initially given to the semaphore. If wanted, one can also increase the keys in semaphore by putting more keys (using put() method) into semaphore than the removed number of keys.  
   
 
-### get()
+### ->get()
 get() is used to get specified number of keys from the semaphore.  
 
 `semaphore_name.get(m);`  
@@ -37,14 +37,14 @@ By default, m=1.
 
 > **Note:** If the keys are not available for a thread/process(i.e., if any other thread/process is using the keys of semaphore), it will wait till the keys get back to the semaphore and then executes it's action. 
 
-### put()  
+### ->put()  
 This method is used to return it's keys to the semaphore.
 
 `semaphore_name.put(k);`
 
 By default, k=1.  
 
-### try_get()
+### ->try_get()
 This method is also used to get specified number of keys from the semaphore. But unlike get() method, here if keys are unavailable it will not wait and returns 0 and the next step executes.
 
 `semaphore_name.try_get(l);`  
