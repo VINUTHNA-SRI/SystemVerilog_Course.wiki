@@ -9,10 +9,12 @@ Now we'll discuss how to use semaphores in system Verilog.
  
 **Methods:**  
 There are 4 main methods that we use from semaphore class.
-1. new()
-2. get()
-3. put()
-4. try_get()
+*.* new()
+*.* get()
+*.* put()
+*.* try_get()
+
+new()
 
 
 ## WHEN
