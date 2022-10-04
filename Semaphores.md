@@ -1,7 +1,6 @@
 
 Semaphore is a built-in class which is provided in the built-in std package of System Verilog.  
 
-Semaphores are basically used when multiple threads or processes are trying to access the same resource. To avoid the conflict of actions caused by those threads or processes while working concurrently, semaphores enables only one thread/process to access the resource and keep the others in hold. And, whenever the action of one thread/process is done, the others get the access to the resource. 
 
 Now we'll discuss how to use semaphores in system Verilog.
   
@@ -21,9 +20,12 @@ This method is used to create a semaphore with particular number of keys.
 
 `semaphore_name=new(n);`  
   
-Here, n is an integer.  
-By default, n=0.
+Here, key count(i.e., n) is an integer.  
+By default, n=0.  
 If a semaphore is not created properly it returns null.  
+
+> **Note:** Key count is the value that is initially given to the semaphore. If wanted, one can also increase the keys in semaphore by putting the keys (using put() method) into semaphore than the removed number of keys.  
+  
 
 ### get()
 get() is used to get specified number of keys from the semaphore.  
@@ -46,7 +48,10 @@ This method is also used to get specified number of keys from the semaphore. But
 
 `semaphore_name.try_get(l);`  
 
-By default, l=1.
+By default, l=1.  
+
+##Usage
+Semaphores are basically used when multiple threads or processes are trying to access the same resource. To avoid the conflict of actions caused by those threads or processes while working concurrently, semaphores enables only one thread/process to access the resource and keep the others in hold. And, whenever the action of one thread/process is done, the others get the access to the resource. 
 
 
 
