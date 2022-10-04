@@ -14,7 +14,7 @@ There are 4 main methods that we use from semaphore class.
 **.** put()  
 **.** try_get()  
 
-####new()####  
+#### new() 
 This method is used to create 
   
 
