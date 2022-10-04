@@ -10,7 +10,7 @@ Now we'll see how to use semaphores in System Verilog.
 `semaphore semaphore_name;`  
  
 ## Methods    
-There are 4 main methods that we use from semaphore class.  
+There are 4 main methods that we use in semaphore class.  
 **.** new()  
 **.** get()  
 **.** put()  
