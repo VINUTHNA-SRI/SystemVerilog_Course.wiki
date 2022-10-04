@@ -1,6 +1,6 @@
-# WHAT
+## WHAT
 
-# HOW
+## HOW
 **Methods**
 
-# WHEN
+## WHEN
