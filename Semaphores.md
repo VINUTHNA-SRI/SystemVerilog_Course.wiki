@@ -8,13 +8,17 @@ Now we'll discuss how to use semaphores in system Verilog.
 `semaphore semaphore_name`  
  
 **Methods:**  
-There are 4 main methods that we use from semaphore class.
-**.** new()
-**.** get()
-**.** put()
-**.** try_get()
+There are 4 main methods that we use from semaphore class.  
+**.** new()  
+**.** get()  
+**.** put()  
+**.** try_get()  
 
-new()
+**new()**  
+This method is used to create 
+  
+
+
 
 
 ## WHEN
