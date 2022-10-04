@@ -20,10 +20,36 @@ There are 4 main methods that we use from semaphore class.
 This method is used to create a semaphore with particular number of keys.  
 
 `semaphore_name=new(n);`  
+  
 Here, n is an integer.  
 By default, n=0.
 If a semaphore is not created properly it returns null.  
-The below example is 
+
+#### get()
+get() is used to get specified number of keys from the semaphore.  
+
+`semaphore_name.get(m);`  
+
+By default, m=1.
+**Note:** If the keys are not available for a thread/process(i.e., if any other thread/process is using the keys of semaphore), it will wait till the keys get back to the semaphore and then executes it's action. 
+
+#### put()  
+This method is used to return it's keys to the semaphore.
+
+`semaphore_name.put(k);`
+
+By default, k=1.
+
+
+
+  
+ 
+
+  
+
+
+
+
 
   
 
