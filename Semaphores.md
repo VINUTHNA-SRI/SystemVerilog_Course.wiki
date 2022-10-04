@@ -55,17 +55,17 @@ By default, l=1.
 ## Usage    
 Semaphores are basically used when multiple threads or processes are trying to access the same resource. To avoid the conflict of actions caused by those threads or processes while working concurrently, semaphores enables only one thread/process to access the resource and keep the others in hold. And, whenever the action of one thread/process is done, the others get the access to the resource.  
 
-##Examples
+## Examples
 
 **.** Below is the example of how to create a handle of semaphore and keys in it and how to get and put keys into the semaphore using the above mentioned methods.  
 
-**GitHub lab code link:** https://github.com/Nitish1371/IPC/blob/main/semaphore/semaphore_example1/sema_exam1.sv
-**GitHub lab output link:** https://github.com/Nitish1371/IPC/blob/main/semaphore/semaphore_example1/transcript
+**GitHub lab code link:** https://github.com/Nitish1371/IPC/blob/main/semaphore/semaphore_example1/sema_exam1.sv  
+**GitHub lab output link:** https://github.com/Nitish1371/IPC/blob/main/semaphore/semaphore_example1/transcript  
 
-**.** The second example helps in understanding how to use try_get() method.
+**.** The second example helps in understanding how to use try_get() method.  
 
-**GitHub lab code link:** https://github.com/Nitish1371/IPC/blob/main/semaphore/semaphore_example2/sema_exam2.sv
-**GitHub lab output link:** https://github.com/Nitish1371/IPC/blob/main/semaphore/semaphore_example2/transcript
+**GitHub lab code link:** https://github.com/Nitish1371/IPC/blob/main/semaphore/semaphore_example2/sema_exam2.sv  
+**GitHub lab output link:** https://github.com/Nitish1371/IPC/blob/main/semaphore/semaphore_example2/transcript  
 
 
  
