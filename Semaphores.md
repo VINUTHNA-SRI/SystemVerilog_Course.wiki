@@ -1,5 +1,6 @@
 
-Semaphore is a built-in class which is provided in the built-in std package of System Verilog.  
+Semaphore is a built-in class which is provided in the built-in std package of System Verilog.   
+In an analogy, semaphore can be understood as a bike rentals shop from where we can use bikes(keys) and the other person(thread/process) can only use the bikes if they are available. And they(thread/process) should wait till the previous bikes are returned.
 
 
 Now we'll discuss how to use semaphores in system Verilog.
