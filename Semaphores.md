@@ -9,7 +9,7 @@ Now we'll discuss how to use semaphores in system Verilog.
 
 `semaphore semaphore_name;`  
  
-## Methods:    
+## Methods    
 There are 4 main methods that we use from semaphore class.  
 **.** new()  
 **.** get()  
@@ -39,7 +39,14 @@ This method is used to return it's keys to the semaphore.
 
 `semaphore_name.put(k);`
 
-By default, k=1.
+By default, k=1.  
+
+### try_get()
+This method is also used to get specified number of keys from the semaphore. But unlike get() method, here if keys are unavailable it will not wait and returns 0 and the next step executes.
+
+`semaphore_name.try_get(l);`  
+
+By default, l=1.
 
 
 
