@@ -4,15 +4,15 @@ Semaphore is a built-in class which is provided in the built-in std package of S
 ## HOW
 Now we'll discuss how to use semaphores in system Verilog.
   
-**Syntax:**
+**Syntax:**  
 `semaphore semaphore_name`  
  
 **Methods:**  
 There are 4 main methods that we use from semaphore class.
-*.* new()
-*.* get()
-*.* put()
-*.* try_get()
+**.** new()
+**.** get()
+**.** put()
+**.** try_get()
 
 new()
 
