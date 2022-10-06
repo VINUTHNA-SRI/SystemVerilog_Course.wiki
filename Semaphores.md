@@ -79,7 +79,7 @@ end
 `        Fig 1. Process accessing only few of the total keys created in semaphore   `
 
 **GitHub lab code link:** https://github.com/VINUTHNA-SRI/SV_Codes/blob/master/semaphore_trial1.sv  
-**GitHub lab output link:**https://github.com/VINUTHNA-SRI/SV_Codes/blob/master/semaphore_trial1.log  
+**GitHub lab output link:** https://github.com/VINUTHNA-SRI/SV_Codes/blob/master/semaphore_trial1.log  
 
 **->** The second example helps in understanding how to use try_get() method.  
 
