@@ -81,7 +81,7 @@ end
 **GitHub lab code link:** https://github.com/VINUTHNA-SRI/SV_Codes/blob/master/semaphore_trial1.sv  
 **GitHub lab output link:** https://github.com/VINUTHNA-SRI/SV_Codes/blob/master/semaphore_trial1.log  
 
-**->** The second example helps in understanding how to use try_get() method.  
+**->** This example helps in understanding how to use try_get() method and what makes it different from get() method.  
 
 **GitHub lab code link:** https://github.com/Nitish1371/IPC/blob/main/semaphore/semaphore_example2/sema_exam2.sv  
 **GitHub lab output link:** https://github.com/Nitish1371/IPC/blob/main/semaphore/semaphore_example2/transcript  
