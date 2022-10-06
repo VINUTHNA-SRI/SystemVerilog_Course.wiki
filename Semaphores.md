@@ -57,10 +57,29 @@ Semaphores are basically used when multiple threads or processes are trying to a
 
 ## Examples
 
-**->** Below is the example of how to create a handle of semaphore and keys in it and how to get and put keys into the semaphore using the above mentioned methods.  
+**->** Below is the example of how to create a handle of semaphore and keys in it and how to get and put keys into the semaphore using the above mentioned methods. 
+ 
+**GitHub lab code link:** https://github.com/VINUTHNA-SRI/SV_Codes/blob/master/semaphore_trial.sv  
+**GitHub lab output link:**https://github.com/VINUTHNA-SRI/SV_Codes/blob/master/semaphore_trial.log  
 
-**GitHub lab code link:** https://github.com/Nitish1371/IPC/blob/main/semaphore/semaphore_example1/sema_exam1.sv  
-**GitHub lab output link:** https://github.com/Nitish1371/IPC/blob/main/semaphore/semaphore_example1/transcript  
+**->** In the below example we try to find what would happen if a process returns only some of the keys it procured and put the remaining later.
+
+```
+initial begin
+  $display("@%0d ns In first initial block", $time);
+  sem.get(4);
+  $display("@%0d ns Block 1:Accessing 4 keys from semaphore", $time);
+  #5;
+  sem.put(2);
+  $display("@%0d ns Block 1:Done using 2 keys", $time);
+  #20;
+  $display("@%0d ns Block 1:Done using the other 2 keys", $time);
+end
+```
+`Fig 1. Process accessing only few of the total keys created in semaphore
+
+**GitHub lab code link:** https://github.com/VINUTHNA-SRI/SV_Codes/blob/master/semaphore_trial1.sv  
+**GitHub lab output link:**https://github.com/VINUTHNA-SRI/SV_Codes/blob/master/semaphore_trial1.log  
 
 **->** The second example helps in understanding how to use try_get() method.  
 
