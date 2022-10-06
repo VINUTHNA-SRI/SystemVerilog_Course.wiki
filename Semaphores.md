@@ -25,7 +25,7 @@ Here, key count(i.e., n) is an integer.
 By default, n=0.  
 If a semaphore is not created properly it returns null.  
 
-> **Note:** Key count is the value that is initially given to the semaphore. If wanted, one can also increase the keys in semaphore by putting more keys (using put() method) into semaphore than the removed number of keys.  
+> Key count is the value that is initially given to the semaphore. If wanted, one can also increase the keys in semaphore by putting more keys (using put() method) into semaphore than the removed number of keys.  
   
 
 ### ->get()
@@ -35,7 +35,7 @@ get() is used to get specified number of keys from the semaphore.
 
 By default, m=1.  
 
-> **Note:** If the keys are not available for a thread/process(i.e., if any other thread/process is using the keys of semaphore), it will wait till the keys get back to the semaphore and then executes it's action. 
+> If the keys are not available for a thread/process(i.e., if any other thread/process is using the keys of semaphore), it will wait till the keys get back to the semaphore and then executes it's action. 
 
 ### ->put()  
 This method is used to return it's keys to the semaphore.
