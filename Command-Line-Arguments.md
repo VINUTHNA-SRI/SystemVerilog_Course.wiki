@@ -4,5 +4,20 @@ Command line arguments are used when we want to avoid test bench recompilation. 
 
 ### $test$plusarg  
 
+```
+module CLI_testargs;
+bit x;
+initial begin
+  x=$test$plusargs("hey");
+  $display("$test$plusargs returns %d",x);
+  if(x)
+    $display("Start process");
+  else
+    $display("exit");
+end
+endmodule
 
-### $val$plusarg
+```  
+
+
+### $value$plusarg
