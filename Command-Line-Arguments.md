@@ -2,7 +2,7 @@ Command line arguments are used when we want to avoid test bench recompilation. 
 
 ## Plusargs  
 
-### $test$plusarg  
+### * $test$plusarg  
 
 
-### $val$plusarg
+### * $val$plusarg
