@@ -5,7 +5,7 @@ Command line arguments are used when we want to avoid test bench recompilation. 
 ### $test$plusarg 
 
 **Syntax:**  
-` $test$plusargs("string") 
+`$test$plusargs("string") 
 
 ```
 module CLI_testargs;
@@ -27,6 +27,6 @@ endmodule
 
 
 **Syntax:**  
-` $value$plusargs("string=format_specifier",variable_name)
+`$value$plusargs("string=format_specifier",variable_name)
 
-Here, format_specifier can be %d,%f,%s etc.
+Here, format_specifier can be %d, %f, %s etc.
