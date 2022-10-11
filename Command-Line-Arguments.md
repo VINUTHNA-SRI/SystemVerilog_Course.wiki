@@ -2,13 +2,16 @@ Command line arguments are used when we want to avoid test bench recompilation. 
 
 ## Plusargs  
 
-### $test$plusarg  
+### $test$plusarg 
+
+**Syntax:**  
+` $test$plusargs("string") 
 
 ```
 module CLI_testargs;
 bit x;
 initial begin
-  x=$test$plusargs("hey");
+  x=$test$plusargs("START");
   $display("$test$plusargs returns %d",x);
   if(x)
     $display("Start process");
@@ -16,8 +19,14 @@ initial begin
     $display("exit");
 end
 endmodule
+``` 
+ 
 
-```  
+
+### $value$plusarg  
 
 
-### $value$plusarg
+**Syntax:**  
+` $value$plusargs("string=format_specifier",variable_name)
+
+Here, format_specifier can be %d,%f,%s etc.
