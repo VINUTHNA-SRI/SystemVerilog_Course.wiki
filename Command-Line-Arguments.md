@@ -27,12 +27,14 @@ endmodule
 ```  
 -> In the above code snippet, if we give **START** in the CL then we'll get **x=1** and **Start process** is displayed. 
 
-<details><summary>**OUTPUT**</summary>
+<details><summary>OUTPUT</summary>
 <p>
+
 ```
-$test$plusargs returns 1
+$test$plusargs returns 1  
 Start process
 ```
+
 </p>
 </details> 
 
