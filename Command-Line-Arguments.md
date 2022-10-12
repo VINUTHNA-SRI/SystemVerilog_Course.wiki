@@ -12,7 +12,7 @@ This function is used when there is a need to get some instruction from command 
 
 `$test$plusargs("string")`   
 
-**Code Snippet**
+**Code Snippet 1**
 
 ```
 module CLI_testargs;
@@ -42,28 +42,55 @@ Start process
 
 </details>   
 
-->The below code makes the usage of $test$plusargs in parallel execution of initial blocks.
-
 **GitHub code link:**
+**GitHub output link:**
+
+
+->The below code makes the usage of $test$plusargs in parallel execution of initial blocks.  
+
+**Code Snippet 2**
+
+```
+initial begin:BEGIN_I
+  x=$test$plusargs("START");
+  $display("@%0dns In first begin block",$time);
+  $display("@%0dns $test$plusargs returns %d",$time,x);
+  if(x)
+    $display("@%0dns Start process",$time);
+  else
+    $display("@%0dns exit",$time);
+end:BEGIN_I
+
+initial begin:BEGIN_II
+  x=$test$plusargs("START");
+  $display("@%0dns In second begin block",$time);
+  $display("@%0dns $test$plusargs returns %d",$time,x);
+  if(x)
+    $display("@%0dns Start process",$time);
+  else
+    $display("@%0dns exit",$time);
+end:BEGIN_II
+```
 
 <details><summary>OUTPUT</summary>
 
 <p>
 
 ```
- @0ns In first begin block
-# @0ns $test$plusargs returns 1
-# @0ns Start process
-# @0ns In second begin block
-# @0ns $test$plusargs returns 1
-# @0ns Start process
+@0ns In first begin block
+@0ns $test$plusargs returns 1
+@0ns Start process
+@0ns In second begin block
+@0ns $test$plusargs returns 1
+@0ns Start process
 ```
 
 </p>
 
 </details>
 
-
+**GitHub code link:**
+**GitHub output link:**
 
 
 ### $value$plusarg  
