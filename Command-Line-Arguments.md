@@ -15,22 +15,28 @@ This function is used when there is a need to get some instruction from command 
 ```
 module CLI_testargs;
 bit x;
-initial begin
+initial begin:BEGIN-I
   x=$test$plusargs("START");
   $display("$test$plusargs returns %d",x);
   if(x)
     $display("Start process");
   else
     $display("exit");
-end
+end:BEGIN-I
 endmodule
 ```  
--> In the above code snippet, if we give **START** in the CL then we'll get x=1 and **Start process** is displayed. 
+-> In the above code snippet, if we give **START** in the CL then we'll get **x=1** and **Start process** is displayed. 
 
-**Output** 
- 
+<details><summary>OUTPUT</summary>
+<p>
 
 
+```
+
+```
+
+</p>
+</details> 
 
 ### $value$plusarg  
 
@@ -44,3 +50,11 @@ This function is used when we need to take an input value from user through comm
 `$value$plusargs("string=format_specifier",variable_name)`
 
 Here, format_specifier can be %d, %f, %s etc.
+
+
+
+
+
+
+
+> Both the functions $test$plusargs and $value$plusargs are case sensitive.
