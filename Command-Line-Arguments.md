@@ -2,9 +2,14 @@ Command line arguments are used when we want to avoid test bench recompilation. 
 
 ## Plusargs  
 
-### $test$plusarg 
+### $test$plusargs 
+
+This function is used when there is a need to get some instruction from command line precisely a string to perform the next lines of code. 
+
+> It is to be noted that all characters of the string mentioned in the function should match the plusarg we provide after + in command line. When the string matches the function $test$plusargs returns 1 otherwise it returns 0.
 
 **Syntax:**  
+
 `$test$plusargs("string")` 
 
 ```
@@ -19,11 +24,17 @@ initial begin
     $display("exit");
 end
 endmodule
-``` 
+```  
+**Output** 
  
 
 
+
 ### $value$plusarg  
+
+This function is used when we need to take an input value from user through command line which can be further used or modified in the code.  
+
+> In the simulation (in command line) we should explicitly give the value as _string=value_ which follows +.
 
 
 **Syntax:**  
