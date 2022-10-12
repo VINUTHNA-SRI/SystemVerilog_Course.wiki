@@ -197,6 +197,8 @@ endmodule
 
 ```  
 
+->Here, we are trying to add contents to a file which we get from command line.
+
 ![Screenshot (457)](https://user-images.githubusercontent.com/113417505/195304551-b743cfba-082c-44c4-9be1-aa136c62b7f1.png)  
 
                              Fig1. Contents of sample.txt before simulation of code  
