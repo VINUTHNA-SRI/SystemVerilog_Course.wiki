@@ -10,7 +10,9 @@ This function is used when there is a need to get some instruction from command 
 
 **Syntax:**  
 
-`$test$plusargs("string")` 
+`$test$plusargs("string")`   
+
+**Code Snippet**
 
 ```
 module CLI_testargs;
@@ -27,7 +29,8 @@ endmodule
 ```  
 -> In the above code snippet, if we give **START** in the CL then we'll get **x=1** and **Start process** is displayed. 
 
-**<details><summary>OUTPUT</summary>**
+<details><summary>OUTPUT</summary>
+
 <p>
 
 ```
@@ -36,7 +39,31 @@ Start process
 ```
 
 </p>
-</details> 
+
+</details>   
+
+->The below code makes the usage of $test$plusargs in parallel execution of initial blocks.
+
+**GitHub code link:**
+
+<details><summary>OUTPUT</summary>
+
+<p>
+
+```
+ @0ns In first begin block
+# @0ns $test$plusargs returns 1
+# @0ns Start process
+# @0ns In second begin block
+# @0ns $test$plusargs returns 1
+# @0ns Start process
+```
+
+</p>
+
+</details>
+
+
 
 
 ### $value$plusarg  
