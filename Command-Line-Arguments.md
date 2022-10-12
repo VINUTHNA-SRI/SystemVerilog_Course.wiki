@@ -6,7 +6,7 @@ Command line arguments are used when we want to avoid test bench recompilation. 
 
 This function is used when there is a need to get some instruction from command line precisely a string to perform the next lines of code. 
 
-> It is to be noted that all characters of the string mentioned in the function should match the plusarg we provide after + in command line. When the string matches the function $test$plusargs returns 1 otherwise it returns 0.
+> It is to be noted that all characters of the string mentioned in the function should match the plusarg we provide after + in the command line. When the string matches, the function $test$plusargs returns 1 otherwise it returns 0.
 
 **Syntax:**  
 
@@ -42,8 +42,8 @@ Start process
 
 </details>   
 
-**GitHub code link:**
-**GitHub output link:**
+**GitHub code link:** https://github.com/VINUTHNA-SRI/SystemVerilog_Course/blob/b7_Team_BJT/Misc_constructs/Command_Line_Arguments/CLI_testargs.sv  
+**GitHub output link:** https://github.com/VINUTHNA-SRI/SystemVerilog_Course/blob/b7_Team_BJT/Misc_constructs/Command_Line_Arguments/CLI_testargs.log
 
 
 ->The below code makes the usage of $test$plusargs in parallel execution of initial blocks.  
@@ -87,10 +87,12 @@ end:BEGIN_II
 
 </p>
 
-</details>
+</details>  
 
-**GitHub code link:**
-**GitHub output link:**
+->Since the string **START** is available for both the blocks the functions returns 1 in both at the same timestamp.
+
+**GitHub code link:** https://github.com/VINUTHNA-SRI/SystemVerilog_Course/blob/b7_Team_BJT/Misc_constructs/Command_Line_Arguments/CLI_testargs2.sv  
+**GitHub output link:** https://github.com/VINUTHNA-SRI/SystemVerilog_Course/blob/b7_Team_BJT/Misc_constructs/Command_Line_Arguments/CLI_testargs2.log  
 
 
 ### $value$plusarg  
