@@ -25,6 +25,8 @@ initial begin
 end
 endmodule
 ```  
+-> In the above code snippet, if we give **START** in the CL then we'll get x=1 and **Start process** is displayed. 
+
 **Output** 
  
 
@@ -38,6 +40,7 @@ This function is used when we need to take an input value from user through comm
 
 
 **Syntax:**  
+
 `$value$plusargs("string=format_specifier",variable_name)`
 
 Here, format_specifier can be %d, %f, %s etc.
