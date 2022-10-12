@@ -10,7 +10,13 @@ This function is used when there is a need to get some instruction from command 
 
 **Syntax:**  
 
-`$test$plusargs("string")`   
+`$test$plusargs("string")`  
+
+**Simulation command:**  
+
+`vsim module_name -c -do "run -all;quit" +string`   
+
+> **Note:** We are using Mentor Questa simulator in Command Line Interface which explains the above command format. 
 
 **Code Snippet 1**
 
@@ -27,6 +33,10 @@ initial begin:BEGIN-I
 end:BEGIN-I
 endmodule
 ```  
+**Simulation command:**  
+
+`vsim CLI_testargs -c -do "run -all;quit" +START`  
+
 -> In the above code snippet, if we give **START** in the CL then we'll get **x=1** and **Start process** is displayed. 
 
 <details><summary>OUTPUT</summary>
@@ -70,7 +80,11 @@ initial begin:BEGIN_II
   else
     $display("@%0dns exit",$time);
 end:BEGIN_II
-```
+```  
+
+**Simulation command:**  
+
+`vsim CLI_testargs2 -c -do "run -all;quit" +START`
 
 <details><summary>OUTPUT</summary>
 
@@ -106,12 +120,113 @@ This function is used when we need to take an input value from user through comm
 
 `$value$plusargs("string=format_specifier",variable_name)`
 
-Here, format_specifier can be %d, %f, %s etc.
+Here, format_specifier can be %d, %s etc.  
+
+**Simulation command:**  
+
+`vsim module_name -c -do "run -all;quit" +string=value`   
+
+**Code Snippet 1**  
+
+```
+module CLI_valargs;
+bit x;
+int y;
+string message;
+initial begin:BEGIN_I
+  x=$value$plusargs("msg=%s",message);
+  $display("$value$plusargs used above returns %0d",x);
+  $display(message);
+  void'($value$plusargs("value=%d",y));
+  y+=1;
+  $display("Incremeneted value of y:%0d",y);
+end:BEGIN_I
+
+endmodule
+
+```
+->In the above code we are trying to give two value arguments(one is a string and the other is an integer) in the command line.
+
+**Simulation command:**  
+
+`vsim CLI_valargs -c -do "run -all;quit" +msg=Hey! +value=2`  
+
+ 
+<details><summary>OUTPUT</summary>
+
+<p>
+
+```
+$value$plusargs used above returns 1
+Hey!
+Incremeneted value of y:3
+```
+
+</p>
+
+</details>  
+
+**GitHub code link:**  https://github.com/VINUTHNA-SRI/SystemVerilog_Course/blob/b7_Team_BJT/Misc_constructs/Command_Line_Arguments/CLI_valargs.sv  
+**GitHub output link:**  https://github.com/VINUTHNA-SRI/SystemVerilog_Course/blob/b7_Team_BJT/Misc_constructs/Command_Line_Arguments/CLI_valargs.log
+
+**Code Snippet 2**  
+
+```
+module CLI_valargs1;
+bit x;
+string y;
+string s;
+int fd,f;
+string message;
+initial begin
+  x=$value$plusargs("msg=%s",message);
+  $display("$value$plusargs used above returns %0d",x);
+  $display(message);
+  void'($value$plusargs("file=%s",y));
+  fd=$fopen(y,"r");
+  $fgets(s,fd);
+  $display(s);
+  $fclose(fd);
+
+  fd=$fopen(y,"a");
+  $fdisplay(fd,"Hurray!");
+  $fclose(fd);
+end
+
+endmodule
+
+```  
+
+![Screenshot (457)](https://user-images.githubusercontent.com/113417505/195304551-b743cfba-082c-44c4-9be1-aa136c62b7f1.png)  
+
+                             Fig1. Contents of sample.txt before simulation of code  
 
 
+**Simulation command:**  
+
+`vsim CLI_valargs1 -l "CLI_valargs1.log" -c -do "run -all;quit" +msg=Hey! +file="sample.txt"`
+
+<details><summary>OUTPUT</summary>
+
+<p>
+
+```
+$value$plusargs used above returns 1
+Hey!
+We are trying to open this file using command line argument and it worked!
+
+```
+
+</p>
+
+</details>   
+
+![Screenshot (459)](https://user-images.githubusercontent.com/113417505/195310106-0bc91d2d-c0b5-4b27-967e-6cf78d05ab6c.png) 
+
+                             Fig2. Contents of sample.txt after simulation of code 
 
 
+**GitHub code link:**  https://github.com/VINUTHNA-SRI/SystemVerilog_Course/blob/b7_Team_BJT/Misc_constructs/Command_Line_Arguments/CLI_valargs1.sv  
+**GitHub output link:**  https://github.com/VINUTHNA-SRI/SystemVerilog_Course/blob/b7_Team_BJT/Misc_constructs/Command_Line_Arguments/CLI_valargs1.log
 
-
-
-> Both the functions $test$plusargs and $value$plusargs are case sensitive.
+> **Note**: Both the functions $test$plusargs and $value$plusargs are case sensitive.
