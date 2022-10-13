@@ -4,7 +4,7 @@ Command line arguments are used when we want to avoid test bench recompilation. 
 
 ### $test$plusargs 
 
-This function is used when there is a need to get some instruction from command line precisely a string to perform the next lines of code. 
+This function is used when there is a need to get some instruction from command line precisely a string to perform next lines of code. 
 
 > It is to be noted that all characters of the string mentioned in the function should match the plusarg we provide after + in the command line. When the string matches, the function $test$plusargs returns 1 otherwise it returns 0.
 
@@ -121,6 +121,7 @@ This function is used when we need to take an input value from user through comm
 `$value$plusargs("string=format_specifier",variable_name)`
 
 Here, format_specifier can be %d, %s etc.  
+The _value_ we give is stored in variable_name and is accessible in the code.
 
 **Simulation command:**  
 
